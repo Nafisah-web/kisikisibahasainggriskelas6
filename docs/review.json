@@ -1,0 +1,361 @@
+{
+  "report": [
+    {
+      "width": 1440,
+      "height": 1000,
+      "overflow": false,
+      "chipScroll": {
+        "client": 1200,
+        "scroll": 1200
+      }
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "overflow": false,
+      "chipScroll": {
+        "client": 976,
+        "scroll": 976
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "overflow": false,
+      "chipScroll": {
+        "client": 720,
+        "scroll": 720
+      }
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "overflow": false,
+      "chipScroll": {
+        "client": 327,
+        "scroll": 587
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "chipScroll": {
+        "client": 357,
+        "scroll": 587
+      }
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "overflow": false,
+      "chipScroll": {
+        "client": 397,
+        "scroll": 587
+      }
+    }
+  ],
+  "errors": [],
+  "contrasts": [
+    {
+      "theme": "light",
+      "fg": "plum",
+      "bg": "bg",
+      "ratio": 12.05
+    },
+    {
+      "theme": "light",
+      "fg": "plum",
+      "bg": "bg-end",
+      "ratio": 10.6
+    },
+    {
+      "theme": "light",
+      "fg": "plum",
+      "bg": "surface",
+      "ratio": 13.08
+    },
+    {
+      "theme": "light",
+      "fg": "plum",
+      "bg": "surface-raised",
+      "ratio": 13.45
+    },
+    {
+      "theme": "light",
+      "fg": "plum",
+      "bg": "soft",
+      "ratio": 11.23
+    },
+    {
+      "theme": "light",
+      "fg": "magenta",
+      "bg": "bg",
+      "ratio": 5.54
+    },
+    {
+      "theme": "light",
+      "fg": "magenta",
+      "bg": "bg-end",
+      "ratio": 4.87
+    },
+    {
+      "theme": "light",
+      "fg": "magenta",
+      "bg": "surface",
+      "ratio": 6.02
+    },
+    {
+      "theme": "light",
+      "fg": "magenta",
+      "bg": "surface-raised",
+      "ratio": 6.19
+    },
+    {
+      "theme": "light",
+      "fg": "magenta",
+      "bg": "soft",
+      "ratio": 5.17
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "bg",
+      "ratio": 12.15
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "bg-end",
+      "ratio": 10.69
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 13.19
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "surface-raised",
+      "ratio": 13.56
+    },
+    {
+      "theme": "light",
+      "fg": "text",
+      "bg": "soft",
+      "ratio": 11.33
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "bg",
+      "ratio": 6.38
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "bg-end",
+      "ratio": 5.61
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "surface",
+      "ratio": 6.92
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "surface-raised",
+      "ratio": 7.12
+    },
+    {
+      "theme": "light",
+      "fg": "muted",
+      "bg": "soft",
+      "ratio": 5.95
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "bg",
+      "ratio": 5.7
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "bg-end",
+      "ratio": 5.01
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "surface",
+      "ratio": 6.19
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "surface-raised",
+      "ratio": 6.36
+    },
+    {
+      "theme": "light",
+      "fg": "success",
+      "bg": "soft",
+      "ratio": 5.31
+    },
+    {
+      "theme": "dark",
+      "fg": "plum",
+      "bg": "bg",
+      "ratio": 11.36
+    },
+    {
+      "theme": "dark",
+      "fg": "plum",
+      "bg": "bg-end",
+      "ratio": 10.32
+    },
+    {
+      "theme": "dark",
+      "fg": "plum",
+      "bg": "surface",
+      "ratio": 9.37
+    },
+    {
+      "theme": "dark",
+      "fg": "plum",
+      "bg": "surface-raised",
+      "ratio": 8.5
+    },
+    {
+      "theme": "dark",
+      "fg": "plum",
+      "bg": "soft",
+      "ratio": 7.24
+    },
+    {
+      "theme": "dark",
+      "fg": "magenta",
+      "bg": "bg",
+      "ratio": 8.15
+    },
+    {
+      "theme": "dark",
+      "fg": "magenta",
+      "bg": "bg-end",
+      "ratio": 7.4
+    },
+    {
+      "theme": "dark",
+      "fg": "magenta",
+      "bg": "surface",
+      "ratio": 6.72
+    },
+    {
+      "theme": "dark",
+      "fg": "magenta",
+      "bg": "surface-raised",
+      "ratio": 6.1
+    },
+    {
+      "theme": "dark",
+      "fg": "magenta",
+      "bg": "soft",
+      "ratio": 5.19
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "bg",
+      "ratio": 15.12
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "bg-end",
+      "ratio": 13.74
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 12.47
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "surface-raised",
+      "ratio": 11.32
+    },
+    {
+      "theme": "dark",
+      "fg": "text",
+      "bg": "soft",
+      "ratio": 9.64
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "bg",
+      "ratio": 9.19
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "bg-end",
+      "ratio": 8.35
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "surface",
+      "ratio": 7.58
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "surface-raised",
+      "ratio": 6.88
+    },
+    {
+      "theme": "dark",
+      "fg": "muted",
+      "bg": "soft",
+      "ratio": 5.86
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "bg",
+      "ratio": 11.04
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "bg-end",
+      "ratio": 10.03
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "surface",
+      "ratio": 9.1
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "surface-raised",
+      "ratio": 8.26
+    },
+    {
+      "theme": "dark",
+      "fg": "success",
+      "bg": "soft",
+      "ratio": 7.04
+    }
+  ]
+}
