@@ -9,3 +9,23 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @page{size:A4;margin:12mm}
 @media print{html,body{background:#fff!important;color:#000!important;color-scheme:light!important;font-family:Arial,sans-serif}.app-shell,.toast,dialog,.skip-link{display:none!important}.print-document{display:block;font-size:10pt;line-height:1.3}.print-school{display:flex;justify-content:center;align-items:center;gap:14px;text-align:center;border-bottom:2px solid #222;padding-bottom:8px;margin-bottom:14px}.print-school img{width:55px;height:55px}.print-school h2{font:bold 15pt Arial;color:#000}.print-document h1{font:bold 13pt Arial;text-align:center;color:#000;margin:0 0 8px}.print-document>p{text-align:center;margin-bottom:5px}.print-document table{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:16px;font-size:10pt}.print-document td,.print-document th{border:1px solid #333;padding:7px 8px;text-align:left}.print-document th:first-child,.print-document td:first-child{width:10mm;text-align:center}.print-document tr{break-inside:avoid}.print-document .footer{border:0;display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:18px;padding:0}.print-document .footer-school{display:none}.print-document .signature,.print-document .signature strong{font-size:10pt;color:#000}.print-document .signature p{margin-bottom:35px}.print-document .signature strong{white-space:nowrap}}
+/* Pembahasan pendamping setiap tujuan pembelajaran. */
+.lesson-toggle{width:100%;justify-content:flex-start;background:var(--soft);color:var(--plum);font-size:14px;font-weight:800;border-radius:15px;padding:12px;margin:7px 0 3px;text-align:left;gap:8px}
+.lesson-toggle>svg:last-child{margin-left:auto;transition:transform 220ms var(--ease)}
+.lesson-toggle[aria-expanded=true]{background:var(--plum);color:var(--surface)}
+.lesson-discussion{padding:18px 0 6px;font-size:16px;line-height:1.7;overflow-wrap:anywhere;animation:arrive 220ms var(--ease)}
+.lesson-discussion h4{margin:0 0 12px;font-family:'Baloo 2',sans-serif;font-size:23px;font-weight:600;line-height:1.25;color:var(--plum);text-wrap:balance}
+.lesson-discussion h5{font-size:14px;color:var(--plum);margin:22px 0 10px;line-height:1.5}
+.lesson-discussion ul{padding-left:21px;margin:0}
+.lesson-discussion li+li{margin-top:12px}
+.lesson-vocabulary{margin:0}
+.lesson-vocabulary>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:start}
+.lesson-vocabulary dt{font-weight:800;color:var(--plum)}
+.lesson-vocabulary dd{margin:0;color:var(--text)}
+.lesson-example{margin:0;padding:16px;border-radius:16px;background:var(--soft);color:var(--text);font-size:16px;white-space:pre-line;line-height:1.8}
+.lesson-translation{margin-top:14px;color:var(--muted)}
+.lesson-takeaway{border-left:3px solid var(--magenta);padding-left:13px;margin-top:20px}
+.lesson-takeaway>strong{font-size:14px;color:var(--plum)}
+.lesson-takeaway p{margin-top:5px}
+.lesson-sources a{display:flex;align-items:center;min-height:44px;padding:8px 0;color:var(--plum);text-decoration:underline;text-underline-offset:3px;font-size:14px}
+@media(prefers-reduced-motion:reduce){.lesson-discussion{animation:none}.lesson-toggle>svg:last-child{transition:none}}

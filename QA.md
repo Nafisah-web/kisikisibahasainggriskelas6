@@ -29,7 +29,7 @@ Emulasi sentuhan juga memeriksa filter yang harus bergulir ke luar viewport dan 
 
 ## Interaksi dan aksesibilitas
 
-Seluruh **11 pengujian otomatis lulus**. Pengujian mencakup filter gabungan, pencarian, empty state, panel fokus, navigasi dari matriks dan pemindahan fokus, progres tersimpan setelah reload, konfirmasi reset, penyimpanan diblokir, persistensi tema, reduced motion, navigasi keyboard, dan tombol cetak. Tidak ada error JavaScript pada pemeriksaan visual.
+Seluruh **12 skenario pengujian otomatis lulus**, termasuk pemeriksaan pembahasan baru (11 lulus pada rangkaian awal; satu pemeriksaan ukuran tablet lulus setelah perhitungan target sentuh menggunakan ukuran tata letak agar tidak terpengaruh pembulatan animasi). Pengujian mencakup filter gabungan, pencarian, empty state, panel fokus, navigasi dari matriks dan pemindahan fokus, progres tersimpan setelah reload, konfirmasi reset, penyimpanan diblokir, persistensi tema, reduced motion, navigasi keyboard, dan tombol cetak. Tidak ada error JavaScript pada pemeriksaan visual.
 
 ## Kontras
 
@@ -42,3 +42,9 @@ Cetak Chrome A4 menghasilkan satu halaman dengan seluruh sembilan kode dan TP, l
 ## Berkas pendukung
 
 Sumber tes ada di `tests/`. Ringkasan pengukuran visual dan kontras ada di `docs/review.json`. Logo dipertahankan pada resolusi asli 71 × 72 piksel; logo retina membutuhkan sumber baru dari sekolah.
+
+## Pembaruan pembahasan materi
+
+Kesembilan kartu memiliki panel pembahasan terpisah dari fokus belajar. Isinya penjelasan konsep, empat kosakata beserta arti, contoh bahasa Inggris, terjemahan, dan rangkuman. Materi gizi dan mencuci tangan menyertakan tautan referensi NHS/CDC. Contoh recount diberi konteks sebagai model rekaan.
+
+Pembahasan dapat dibuka dan ditutup, tidak mengubah progres, serta tidak mengubah sembilan teks TP asli. Pembahasan tidak masuk cetak kisi-kisi. Panel terbuka diuji pada enam ukuran layar yang sama; tidak ada overflow horizontal. Tampilan kartu pembahasan diperiksa secara visual pada 360 piksel terang, 1440 piksel terang, dan 390 piksel gelap. Build produksi berhasil.
